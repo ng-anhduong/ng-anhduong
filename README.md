@@ -1,7 +1,11 @@
 ## Hi, I'm Duong 🤗
 
-**Digital Transformation · Agentic AI · LLM Solutioning · Enterprise Efficiency**
+**Digital Transformation · Software · Product · Applied AI**
 
-I build AI-powered systems and rule-based automations that solve real business problems — from process automation to product/system solutioning for enterprise teams. Currently exploring how Agentic AI and LLMs can drive digital transformation and operational efficiency at scale.
+I love building things that make someone’s day a little easier. Whether I’m working on a customer-facing product or an internal tool, I like to start by asking people what slows them down.
 
-📬 Open to connect, collaborate, and explore new opportunities to work and learn — feel free to reach out!
+I’m especially curious about how software, AI and automation can simplify everyday workflows. What excites me most is seeing a team get hours back each week or a customer breeze through a task they used to need help with.
+
+📬 I’m always happy to talk about what you’re building or explore working together. Feel free to connect!
+
+[LinkedIn](https://www.linkedin.com/in/anh-duong-nguyen-ad24/) · [Email](mailto:anhduongngn06@gmail.com)
