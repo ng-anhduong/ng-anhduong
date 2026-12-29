@@ -1,6 +1,6 @@
 ## Hi, I'm Duong 🤗
 
-**Digital Transformation · Software · Product · Applied AI**
+**AI & Digital Transformation · Software · Product**
 
 I love building things that make someone’s day a little easier. Whether I’m working on a customer-facing product or an internal tool, I like to start by asking people what slows them down.
 
